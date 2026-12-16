@@ -137,6 +137,22 @@
 .toggle-password:hover {
     color: #2563eb;
 }
+.forgot-password {
+    text-align: right;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.forgot-password a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
     </style>
 </head>
 
@@ -179,6 +195,11 @@
         placeholder="Enter your password"
         minlength="8"
         required>
+<div class="forgot-password">
+    <a href="forgot-password.html">
+        Forgot Password?
+    </a>
+</div>    
 
     <button
         type="button"
